@@ -1,0 +1,17 @@
+## Dependencies needed to build/run
+[FreeImage](https://freeimage.sourceforge.io), [tiff-4.7.1](https://download.osgeo.org/libtiff), [NPP](https://developer.nvidia.com/cuda-downloads)
+
+## Prerequisites
+
+Download and install the [CUDA Toolkit 13.1](https://developer.nvidia.com/cuda-downloads) for your corresponding platform. The CUDA toolkit definition files (cuda-toolkit/Common and cuda-toolkit/Common/UtilNPP) must be installed to the directory $(HOME)
+Make sure the dependencies mentioned in [Dependencies]() section above are installed.
+
+## Build and Run
+
+### Linux
+The Linux samples are built using makefiles. To use the makefiles, change the current directory to the distribution directory, and run make:
+```
+$ cd <name_of_distribution_dir>
+$ make
+```
+
