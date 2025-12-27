@@ -2,7 +2,7 @@
 
 ## Description
 
-A NPP CUDA Sample that demonstrates how to use NPP nppiRotate_8u_C1R_Ctx function to perform an image rotation for the images from the miscellaneous Database images, after they are mapped to black and white TIFF images, from the USC Viberti Signal and Image Processing Institute image database (https://sipi.usc.edu/database/)
+A NPP CUDA Sample that demonstrates how to use the NPP nppiRotate_8u_C1R_Ctx function to perform an image rotation for the images from the Miscellaneous Database from the USC Viberti Signal and Image Processing Institute image database (https://sipi.usc.edu/database/), for black and white TIFF images.
 
 ## Key Concepts
 
@@ -33,11 +33,21 @@ Make sure the dependencies mentioned in [Dependencies]() section above are insta
 ## Build and Run
 
 ### Linux
-The Linux samples are built using makefiles. To use the makefiles, change the current directory to the sample directory you wish to build, and run make:
+The Linux imageRotationNPP application is built using makefiles. To use the makefiles, change the current directory to the distribution directory you wish to build, and run make:
 ```
-$ cd <sample_dir>
+$ cd <distribution_directory>
 $ make
 ```
 
-## References (for more details)
+## Command Line Arguments
+imageRotationNPP input==<inputfilename> output=<outputfilename> angle=<angleindegrees>
+
+The units of the angle argument is degrees.
+
+If the inputfilename argument is not supplied, the default is data/boat.512.tiff
+If the outputfilename argument is not supplied, the default is <inputfilename>_rotate.pgm
+If the angle argument is not suppliek, the default is 30 degreees.
+
+## References 
+https://docs.nvidia.com/cuda/npp/index.html
 
