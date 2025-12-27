@@ -40,7 +40,7 @@ $ make
 ```
 
 ## Command Line Arguments
-imageRotationNPP input==<inputfilename> output=<outputfilename> angle=<angleindegrees>
+imageRotationNPP input=<inputfilename> output=<outputfilename> angle=<angleindegrees>
 
 The units of the angle argument is degrees.
 
